@@ -32,7 +32,7 @@ Apresentação: **09/12/2026 (13:30)**
 - [ ] `POST /api/salvos/:conteudoId`
 - [ ] `DELETE /api/salvos/:conteudoId`
 - [ ] `GET /api/prazos?semana=AAAA-MM-DD` (itens da semana, para o calendário)
-- [ ] `GET /api/usuarios/me` (perfil fixo: Ronald Richards)
+- [x] `GET /api/usuarios/me` (perfil fixo: Ronald Richards)
 - [ ] Registrar as rotas novas no `app.js`
 - [ ] Tratamento de erros nas rotas novas (formato `{ "erro": "..." }`)
 - [x] Preencher as seções "em definição" do `docs/api-contrato.md` (salvos, prazos, usuário)
