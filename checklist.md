@@ -35,7 +35,7 @@ Apresentação: **09/12/2026 (13:30)**
 - [ ] `GET /api/usuarios/me` (perfil fixo: Ronald Richards)
 - [ ] Registrar as rotas novas no `app.js`
 - [ ] Tratamento de erros nas rotas novas (formato `{ "erro": "..." }`)
-- [ ] Preencher as seções "em definição" do `docs/api-contrato.md` (salvos, prazos, usuário)
+- [x] Preencher as seções "em definição" do `docs/api-contrato.md` (salvos, prazos, usuário)
 - [ ] Testar todas as rotas pelo navegador ou PowerShell
 
 ---
