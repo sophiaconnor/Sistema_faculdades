@@ -1,0 +1,1 @@
+lista de rotas, formato do JSON e tratamento de erros.
