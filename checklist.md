@@ -26,11 +26,11 @@ Apresentação: **09/12/2026 (13:30)**
 
 ## Pessoa 2: Backend de salvos, prazos e usuário (`backend/`)
 
-- [ ] `salvos.service.js`: guardar salvos por visitante (em memória, com um `Map`)
-- [ ] Ler o cabeçalho `x-visitante-id` nas rotas de salvos
-- [ ] `GET /api/salvos`
-- [ ] `POST /api/salvos/:conteudoId`
-- [ ] `DELETE /api/salvos/:conteudoId`
+- [x] `salvos.service.js`: guardar salvos por visitante (em memória, com um `Map`)
+- [x] Ler o cabeçalho `x-visitante-id` nas rotas de salvos
+- [x] `GET /api/salvos`
+- [x] `POST /api/salvos/:conteudoId`
+- [x] `DELETE /api/salvos/:conteudoId`
 - [ ] `GET /api/prazos?semana=AAAA-MM-DD` (itens da semana, para o calendário)
 - [x] `GET /api/usuarios/me` (perfil fixo: Ronald Richards)
 - [ ] Registrar as rotas novas no `app.js`

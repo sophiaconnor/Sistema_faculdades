@@ -3,6 +3,7 @@ const path = require('path');
 
 const conteudosRoutes = require('./routes/conteudos.routes');
 const usuariosRoutes = require('./routes/usuarios.routes');
+const salvosRoutes = require('./routes/salvos.routes');
 
 const app = express();
 
@@ -12,6 +13,7 @@ app.use(express.json());
 // Rotas da API (todas começam com /api)
 app.use('/api/conteudos', conteudosRoutes);
 app.use('/api/usuarios', usuariosRoutes);
+app.use('/api/salvos', salvosRoutes);
 
 // Rota /api desconhecida: responde no formato de erro combinado
 app.use('/api', (req, res) => {
