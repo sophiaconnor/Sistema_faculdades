@@ -31,12 +31,12 @@ Apresentação: **09/12/2026 (13:30)**
 - [x] `GET /api/salvos`
 - [x] `POST /api/salvos/:conteudoId`
 - [x] `DELETE /api/salvos/:conteudoId`
-- [ ] `GET /api/prazos?semana=AAAA-MM-DD` (itens da semana, para o calendário)
+- [x] `GET /api/prazos?semana=AAAA-MM-DD` (itens da semana, para o calendário)
 - [x] `GET /api/usuarios/me` (perfil fixo: Ronald Richards)
-- [ ] Registrar as rotas novas no `app.js`
-- [ ] Tratamento de erros nas rotas novas (formato `{ "erro": "..." }`)
+- [x] Registrar as rotas novas no `app.js`
+- [x] Tratamento de erros nas rotas novas (formato `{ "erro": "..." }`)
 - [x] Preencher as seções "em definição" do `docs/api-contrato.md` (salvos, prazos, usuário)
-- [ ] Testar todas as rotas pelo navegador ou PowerShell
+- [x] Testar todas as rotas pelo navegador ou PowerShell
 
 ---
 
